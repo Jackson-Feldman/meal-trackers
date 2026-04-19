@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Personal prep-guide docs and logged data — never push these publicly
+**/Source Data/
+plan-state-*.json
+
+# Claude Code local machine state (the permission allowlist is per-machine)
+.claude/settings.local.json
+.claude/plans/
